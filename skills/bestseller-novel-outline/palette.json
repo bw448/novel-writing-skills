@@ -1,0 +1,525 @@
+{
+  "meta": {
+    "name": "爆款长篇小说大纲 — 类型配方库",
+    "version": "1.0.0",
+    "description": "12种中文网文爆款类型的完整创作配方，包含结构模板、人物原型、爽点虐点模式、伏笔策略等。每种类型均可直接用于生成百万字级小说完整大纲。",
+    "totalCombinations": "12种类型 × 每种3-5种主角原型 × 4-8种开篇钩子 × 多种结构变体 = 数千种独特配方"
+  },
+  "genres": {
+    "xuanhuan": {
+      "genreId": "xuanhuan",
+      "genreName": "玄幻/仙侠",
+      "subGenres": ["古典仙侠", "凡人流", "洪荒流", "系统修真", "废材逆袭"],
+      "description": "以东方修炼体系为核心，主角从凡人起步，通过修炼、奇遇、战斗逐步成长，最终证道超脱。世界观通常包含人界、仙界、神界等多重位面。",
+      "readerBase": "男性向为主，18-35岁，追求成长快感和想象力满足",
+      "typicalWordCount": {"min": 800000, "max": 5000000, "sweetSpot": 1500000},
+      "chapterLength": {"min": 2000, "max": 3500, "optimal": 2800},
+      "structure": {
+        "acts": 5,
+        "actsDescription": {
+          "act1": {"name": "微末起步", "chapters": "1-80", "focus": "主角获得金手指/奇遇，初入修炼，建立初期人脉"},
+          "act2": {"name": "崭露头角", "chapters": "81-180", "focus": "在宗门/势力中崛起，第一次重大危机与突破，建立核心关系网"},
+          "act3": {"name": "名动一方", "chapters": "181-300", "focus": "成为一方强者，卷入更大势力纷争，发现世界真相的一角"},
+          "act4": {"name": "天地为局", "chapters": "301-420", "focus": "参与位面级冲突，对抗真正的大敌，修为突破至高境界"},
+          "act5": {"name": "证道超脱", "chapters": "421-500", "focus": "最终对决，揭开世界终极秘密，证道/飞升/开创新时代"}
+        },
+        "arcsPerAct": "2-4",
+        "chaptersPerArc": {"minor": "8-15", "medium": "25-40", "major": "50-70"},
+        "climaxSpacing": {
+          "minorClimax": "every 8-12 chapters (小高潮：夺宝、小比试、突破小境界)",
+          "mediumClimax": "every 25-40 chapters (中高潮：宗门大比、秘境探险、击杀强敌)",
+          "majorClimax": "every 50-70 chapters (大高潮：卷终大战、飞升、势力覆灭)"
+        }
+      },
+      "worldBuilding": {
+        "requiredElements": [
+          "修炼境界体系（如：炼气→筑基→金丹→元婴→化神→炼虚→合体→大乘→渡劫）",
+          "宗门/势力分布图（正道、魔道、散修、隐世家族）",
+          "地理架构（至少3层：凡人界域→修炼界域→上界/秘境）",
+          "功法/法术/法宝体系",
+          "天地规则（灵气、天劫、天道、因果）",
+          "历史纪元表（上古→中古→近古→当代）"
+        ],
+        "optionalElements": [
+          "丹药体系（丹方、丹药品阶、炼丹师等级）",
+          "阵法体系",
+          "妖兽/神兽体系（品阶、血脉、化形）",
+          "特殊体质/血脉",
+          "秘境/洞天福地",
+          "交易体系（灵石→灵晶→仙晶）"
+        ]
+      },
+      "characterArchetypes": {
+        "protagonist": {
+          "commonTypes": [
+            {"type": "废材逆袭型", "setup": "天赋被封印的绝世天才/穿越者附体废材", "arc": "从被嘲笑到碾压群雄", "frequency": "最常见"},
+            {"type": "重生复仇型", "setup": "前世被害/被背叛的大能重生到少年时期", "arc": "利用前世记忆抢占先机，手刃仇敌", "frequency": "非常流行"},
+            {"type": "凡人修仙型", "setup": "资质平庸的普通人靠毅力和机缘", "arc": "以凡人之躯比肩神明", "frequency": "经典类型"},
+            {"type": "天才流放型", "setup": "本是天才但遭陷害被逐出师门", "arc": "以更强姿态回归，洗刷冤屈", "frequency": "常见"},
+            {"type": "穿越创新者型", "setup": "现代人穿越到修真世界", "arc": "用现代思维改造修炼体系", "frequency": "流行"}
+          ],
+          "essentialTraits": ["坚韧不拔", "有自己的底线/原则", "对待敌人冷酷但对身边人重情", "有一个致命的性格弱点（易信人/过于刚直/情劫）"],
+          "powerProgressionTemplate": "每30-50章一个大境界突破，每10-15章一个小突破/获得新能力"
+        },
+        "antagonist": {
+          "hierarchy": [
+            {"tier": "初级反派", "role": "同辈竞争者、纨绔子弟", "lifespan": "20-40章", "function": "初期练级对象"},
+            {"tier": "中级反派", "role": "宗门长老/敌对势力首领", "lifespan": "50-100章", "function": "阶段性BOSS"},
+            {"tier": "高级反派", "role": "魔道巨擘/异族首领", "lifespan": "100-200章", "function": "卷级大反派"},
+            {"tier": "终极反派", "role": "幕后黑手/天道/域外天魔", "lifespan": "贯穿全书", "function": "终极对决目标"}
+          ],
+          "principle": "每一层反派都应有自己的动机和逻辑，最成功的反派是\"站在他的角度他也是对的\""
+        },
+        "supporting": {
+          "mentor": {"function": "引路人和保护伞", "fate": "通常中期陨落/飞升以迫使主角独立"},
+          "loveInterest": {"function": "情感锚点和软肋", "principle": "不只是花瓶，应有自己的修炼线和成长"},
+          "brothers": {"function": "并肩作战的挚友", "count": "2-3人核心", "fate": "至少一人关键时刻为保护主角而死"},
+          "rival": {"function": "亦敌亦友的竞争者", "arc": "从竞争到惺惺相惜"},
+          "comicRelief": {"function": "调节氛围", "role": "话痨/贪财/好吃但关键时刻靠谱"}
+        }
+      },
+      "plotPatterns": {
+        "openingHooks": [
+          {"name": "陨落天才", "description": "曾经的天才一夜之间修为尽失，在最低谷时觉醒/得到奇遇", "effectiveness": "极高"},
+          {"name": "重生归来", "description": "前世被至亲背叛而死，睁眼回到X年前一切未发生之时", "effectiveness": "极高"},
+          {"name": "异宝认主", "description": "偶然获得一件不起眼的物品，实为逆天神器", "effectiveness": "高"},
+          {"name": "血脉觉醒", "description": "被认为废物的血脉在某次危机中觉醒，震惊全族", "effectiveness": "高"},
+          {"name": "穿越附体", "description": "现代人穿越到刚被退婚/废掉的废材身上", "effectiveness": "流行"},
+          {"name": "被逐出门", "description": "被冤枉/陷害逐出师门，离开时立下誓言", "effectiveness": "经典"}
+        ],
+        "midStoryEscalations": [
+          "宗门大比 / 天骄聚会 → 展示实力，打脸看不起主角的人",
+          "秘境探险 → 获得大机缘，但也遭遇更强敌人",
+          "势力战争 → 主角从个人战升级到势力战层面",
+          "身份揭露 → 主角的身世/血脉有更大秘密",
+          "飞升/跨界 → 从低等位面进入高等位面，实力重新洗牌"
+        ],
+        "climaxPatterns": [
+          "以弱胜强：主角越级击杀强敌，震惊天下",
+          "众叛亲离：被所有人抛弃时独自突破极限",
+          "身份逆转：曾经看不起主角的人跪求饶恕",
+          "牺牲与守护：为保护珍视之人/物燃烧一切"
+        ],
+        "endingTypes": [
+          {"type": "飞升证道", "description": "主角突破终极境界，飞升更高位面", "satisfaction": "高"},
+          {"type": "开创新纪元", "description": "打破旧有秩序，建立新的修炼体系/世界规则", "satisfaction": "很高"},
+          {"type": "归隐团圆", "description": "平定一切后与爱人/兄弟过上平静生活", "satisfaction": "中等"},
+          {"type": "牺牲成仁", "description": "为守护世界/所爱之人而陨落，但留下传承", "satisfaction": "虐心但深刻"}
+        ]
+      },
+      "bestsellerRecipe": {
+        "爽点": [
+          {"name": "修为突破", "description": "战斗中/危机时突破境界，反败为胜", "frequency": "每15-20章至少一次"},
+          {"name": "打脸逆袭", "description": "被轻视后在公开场合展现实力碾压", "frequency": "每10-15章一次"},
+          {"name": "奇遇夺宝", "description": "在秘境/险地中获得逆天机缘", "frequency": "每20-30章一次"},
+          {"name": "身份揭露", "description": "隐藏的身份/实力被揭露时周围人的震惊", "frequency": "每50-80章一次"},
+          {"name": "越级击杀", "description": "以低境界击败高境界敌人", "frequency": "每25-40章一次"},
+          {"name": "收小弟/建势力", "description": "收服强者/建立自己势力", "frequency": "每30-50章一次"}
+        ],
+        "虐点": [
+          {"name": "红颜陨落", "description": "心爱之人为保护主角或被迫害而死", "usage": "中期重大转折点"},
+          {"name": "师门覆灭", "description": "师尊/宗门为保护主角被强敌覆灭", "usage": "促使主角真正变强的契机"},
+          {"name": "兄弟反目", "description": "最好的兄弟因利益/误会背叛", "usage": "人性深度刻画"},
+          {"name": "被至亲抛弃", "description": "父母/家族选择放弃主角", "usage": "塑造孤独英雄"}
+        ],
+        "反转点": [
+          {"name": "废材实为最强血脉", "description": "被认为废物的血脉实为上古最强，只是觉醒条件苛刻"},
+          {"name": "师尊的真实身份", "description": "一路指导的师尊实为最终BOSS/上古大能"},
+          {"name": "敌人的真实目的", "description": "一直对抗的敌人实为在阻止更大的灾难"},
+          {"name": "世界的真相", "description": "整个修炼界只是一个更大的囚笼/试验场"}
+        ],
+        "期待点": [
+          "下一个境界会获得什么新能力？",
+          "主角将如何报复曾经欺辱他的人？",
+          "那个神秘的宝物/传承到底是什么？",
+          "女主的真实身份是什么？",
+          "失踪的父母/师尊去了哪里？"
+        ],
+        "pacingTemplate": {
+          "description": "经典的\"三紧一松\"节奏：3章紧张剧情 → 1章相对轻松（修炼感悟/日常互动/信息整理）",
+          "chapterHookRule": "每章结尾必须有钩子——要么是信息增量（新发现/新人物/新势力），要么是情绪钩子（悬念/期待/担忧）",
+          "volumeRhythm": "每卷40-60章：前10章铺垫→中间20-30章发展→最后10章高潮→卷末留3-5章过渡和埋新伏笔"
+        }
+      },
+      "foreshadowingStrategy": {
+        "shortTerm": {"range": "3-15章", "purpose": "章节间的钩子和悬念"},
+        "mediumTerm": {"range": "30-80章", "purpose": "卷内伏笔和人物伏笔"},
+        "longTerm": {"range": "100-500章", "purpose": "主线级别的揭秘（身世、世界真相、终极BOSS身份）"},
+        "trackingMethod": "每条伏笔分配编号F-XXX，记录：内容、埋下章节、每次暗示的章节、预期回收章节、实际回收章节、状态"
+      },
+      "volumeStructure": [
+        {"volumeNumber": 1, "name": "微末崛起", "chapters": "1-60", "wordCount": "约12-18万", "focus": "主角出场、获得金手指/奇遇、初入修炼、第一次高光时刻"},
+        {"volumeNumber": 2, "name": "宗门风云", "chapters": "61-130", "wordCount": "约14-21万", "focus": "进入宗门/势力、同辈竞争、宗门大比、第一次重大危机"},
+        {"volumeNumber": 3, "name": "乱世将起", "chapters": "131-210", "wordCount": "约16-24万", "focus": "卷入更大势力纷争、发现隐藏的真相线索、实力飞跃"},
+        {"volumeNumber": 4, "name": "天地为局", "chapters": "211-300", "wordCount": "约18-27万", "focus": "位面级冲突、真正敌人的面纱揭开、关键人物牺牲"},
+        {"volumeNumber": 5, "name": "我为主宰", "chapters": "301-380", "wordCount": "约16-24万", "focus": "主角成为一方霸主、对抗幕后黑手、整合所有势力"},
+        {"volumeNumber": 6, "name": "证道永恒", "chapters": "381-450", "wordCount": "约14-21万", "focus": "最终对决、终极秘密揭露、证道/飞升/新纪元"}
+      ]
+    },
+    "dushi": {
+      "genreId": "dushi",
+      "genreName": "都市/现实",
+      "subGenres": ["商战职场", "医流高手", "兵王归来", "鉴宝收藏", "娱乐明星", "校园青春", "都市异能"],
+      "description": "以现代都市为背景，主角凭借某种特殊能力/知识/背景在城市中崛起。强调现实感和代入感，同时满足读者对社会地位跃升的想象。",
+      "readerBase": "男性向为主（但也有大量女性向变体），20-40岁，追求代入感和社会认同",
+      "typicalWordCount": {"min": 600000, "max": 3000000, "sweetSpot": 1200000},
+      "chapterLength": {"min": 2000, "max": 3000, "optimal": 2500},
+      "structure": {
+        "acts": 4,
+        "actsDescription": {
+          "act1": {"name": "身份确立", "chapters": "1-50", "focus": "主角出场、能力展示、建立初期人际网和事业雏形"},
+          "act2": {"name": "事业攀升", "chapters": "51-180", "focus": "事业快速发展、各方势力登场、情感线展开"},
+          "act3": {"name": "危机与抉择", "chapters": "181-280", "focus": "遭遇最大危机、价值观冲突、重要关系考验"},
+          "act4": {"name": "巅峰与回归", "chapters": "281-400", "focus": "登顶行业/领域巅峰、解决终极矛盾、人生选择"}
+        },
+        "arcsPerAct": "2-3",
+        "chaptersPerArc": {"minor": "5-10", "medium": "20-35", "major": "40-60"},
+        "climaxSpacing": {
+          "minorClimax": "every 5-10 chapters (小高潮：打脸装逼、小项目成功、情敌吃瘪)",
+          "mediumClimax": "every 20-35 chapters (中高潮：事业里程碑、感情突破、身份揭露)",
+          "majorClimax": "every 40-60 chapters (大高潮：商业决战、身份大白、终极选择)"
+        }
+      },
+      "worldBuilding": {
+        "requiredElements": [
+          "城市设定（至少一个主城市，详细到街区/公司/常去场所）",
+          "行业/领域设定（主角所在行业的内幕、规则、层级）",
+          "社会关系网络（家族、商业伙伴、敌人、官方）",
+          "时间锚定（当代/近未来，明确年份或时间参照）",
+          "经济体系（收入层级、资产规模、商业逻辑）"
+        ],
+        "optionalElements": [
+          "异能/特殊能力体系（如有则需详细规则和限制）",
+          "隐藏势力体系（古武世家、隐世门派、神秘组织）",
+          "国际势力布局"
+        ]
+      },
+      "characterArchetypes": {
+        "protagonist": {
+          "commonTypes": [
+            {"type": "兵王/杀手归来型", "setup": "退役兵王/杀手回归都市过平凡生活", "arc": "从隐姓埋名到被迫展露实力到登上巅峰", "frequency": "经典"},
+            {"type": "神医/高手在都市型", "setup": "掌握超凡医术/技能的高手混迹都市", "arc": "从被看不起到人人求着", "frequency": "流行"},
+            {"type": "重生经商型", "setup": "重生回到过去，利用前世记忆抢占商业先机", "arc": "从草根到商业帝国", "frequency": "近年流行"},
+            {"type": "学霸/技术天才型", "setup": "拥有超凡智力的普通学生/社畜", "arc": "技术改变命运，白手起家", "frequency": "常见"},
+            {"type": "赘婿逆袭型", "setup": "入赘豪门被看不起的赘婿", "arc": "真实身份揭露→打脸→掌控一切", "frequency": "爆款配方"}
+          ],
+          "essentialTraits": ["低调但有底线（人不犯我我不犯人）", "护短（对自己人极度维护）", "有特殊技能/知识/身份作为核心竞争力", "在某个维度有隐藏的\"大号\""]
+        },
+        "antagonist": {
+          "types": [
+            {"type": "商业对手", "function": "正面竞争+背后使绊", "depth": "应有自己的商业逻辑"},
+            {"type": "情敌/世家子弟", "function": "情感线对手+背景板", "depth": "不全是坏人，只是立场不同"},
+            {"type": "幕后势力", "function": "操控棋局的大佬", "depth": "有自己的苦衷或更大的格局"},
+            {"type": "系统/体制", "function": "不公正的规则本身", "depth": "不是个人而是结构"}
+          ]
+        },
+        "supporting": {
+          "loveInterest": {"count": "通常1-3个主要女性角色", "types": ["青梅竹马", "商界女强人", "邻家女孩", "世家大小姐"]},
+          "brothers": {"function": "出生入死的兄弟", "origin": "战友/同学/创业伙伴"},
+          "mentor": {"function": "引路人（可能是已故的）", "form": "老师/前辈/一本书/一段经历"},
+          "family": {"function": "软肋和动力来源", "role": "需要被保护的父母/妹妹/女儿"}
+        }
+      },
+      "plotPatterns": {
+        "openingHooks": [
+          {"name": "退役归来", "description": "兵王/杀手完成最后一个任务后回归都市，想过平凡生活", "effectiveness": "经典"},
+          {"name": "重生觉醒", "description": "一觉醒来回到N年前，一切尚未发生", "effectiveness": "极高"},
+          {"name": "偶然救人", "description": "意外救了一个大人物/美女，人生从此改变", "effectiveness": "高"},
+          {"name": "身份反转", "description": "赘婿/底层员工的真实身份被意外揭露", "effectiveness": "极高"},
+          {"name": "遗产/传承", "description": "收到神秘遗产/传承，开启隐藏能力", "effectiveness": "高"}
+        ],
+        "midStoryEscalations": [
+          "事业升级：从小生意→中型公司→行业巨头→商业帝国",
+          "对手升级：从小混混→本地富二代→行业大鳄→跨国势力",
+          "身份揭露升级：一层层剥开主角的真实身份/背景",
+          "地域扩展：一个城市→全省→全国→国际"
+        ],
+        "climaxPatterns": [
+          "商业决战：主角以弱胜强击败行业巨头",
+          "身份大白：所有隐藏的身份在同一时刻被揭露",
+          "终极选择：在事业巅峰和珍视之人之间做选择",
+          "复仇/清算：一次性清算所有敌人"
+        ],
+        "endingTypes": [
+          {"type": "巅峰隐退", "description": "登上巅峰后选择回归平凡生活", "satisfaction": "高"},
+          {"type": "帝国永固", "description": "建立稳固的商业/权力帝国", "satisfaction": "高"},
+          {"type": "新的征程", "description": "在国内登顶后向国际/新领域进发", "satisfaction": "开放式"}
+        ]
+      },
+      "bestsellerRecipe": {
+        "爽点": [
+          {"name": "打脸装逼", "description": "被看不起时展露实力/身份碾压", "frequency": "每5-8章至少一次"},
+          {"name": "英雄救美", "description": "在关键时刻出手相助", "frequency": "每15-20章一次"},
+          {"name": "身份揭露", "description": "隐藏的身份被一层层揭开", "frequency": "每30-50章一次"},
+          {"name": "以势压人", "description": "用更大的背景/势力碾压对手", "frequency": "每10-15章一次"},
+          {"name": "点石成金", "description": "随手之举产生巨大收益/影响", "frequency": "每10-20章一次"}
+        ],
+        "虐点": [
+          {"name": "红颜误会", "description": "因误会和女主产生裂痕", "usage": "情感线张力"},
+          {"name": "兄弟牺牲", "description": "战友/兄弟为保护主角而死", "usage": "重大转折"},
+          {"name": "亲人受害", "description": "家人因主角的敌人而受伤害", "usage": "促使主角不再低调"}
+        ],
+        "反转点": [
+          {"name": "小人物大背景", "description": "看似普通的主角有惊天背景"},
+          {"name": "敌人的真实身份", "description": "一直对抗的敌人实为保护主角的人"},
+          {"name": "幕后棋手", "description": "主角的一切经历都是某个大人物布的局"}
+        ],
+        "期待点": [
+          "主角的真实身份什么时候全部揭露？",
+          "那个最强的敌人会如何被击败？",
+          "主角和女主什么时候在一起？",
+          "主角会建立怎样的商业帝国？"
+        ],
+        "pacingTemplate": {
+          "description": "快的\"爽点节奏\"：每7-10章一个完整的\"打脸\"小故事线",
+          "chapterHookRule": "每章结尾必须让读者想知道\"然后呢？\"",
+          "volumeRhythm": "每卷30-50章：事业线+感情线双线并行，至少一个爽点高潮"
+        }
+      },
+      "foreshadowingStrategy": {
+        "shortTerm": {"range": "3-10章", "purpose": "人物关系发展"},
+        "mediumTerm": {"range": "20-50章", "purpose": "身份线索和商业布局"},
+        "longTerm": {"range": "50-200章", "purpose": "主角真实身份和终极敌人"}
+      },
+      "volumeStructure": [
+        {"volumeNumber": 1, "name": "锋芒初露", "chapters": "1-50", "focus": "主角出场、能力展示、建立初期关系"},
+        {"volumeNumber": 2, "name": "风云际会", "chapters": "51-130", "focus": "事业起步、各方势力登场、情感线展开"},
+        {"volumeNumber": 3, "name": "龙跃于渊", "chapters": "131-220", "focus": "事业飞跃、身份开始揭露、重大危机"},
+        {"volumeNumber": 4, "name": "巅峰对决", "chapters": "221-300", "focus": "身份大白、商业决战、终极选择"},
+        {"volumeNumber": 5, "name": "君临天下", "chapters": "301-380", "focus": "登顶巅峰、整合势力、解决一切恩怨"}
+      ]
+    },
+    "yanqing": {
+      "genreId": "yanqing",
+      "genreName": "言情/古言",
+      "subGenres": ["现代言情", "古代言情", "仙侠言情", "豪门总裁", "校园纯爱", "先婚后爱", "破镜重圆"],
+      "description": "以情感关系为核心驱动力的故事。聚焦于男女主角之间从相遇、冲突、误解到最终相爱的完整情感弧线。可以是现代背景、古代背景或架空背景。",
+      "readerBase": "女性向为主，16-40岁，追求情感共鸣和理想关系想象",
+      "typicalWordCount": {"min": 400000, "max": 2000000, "sweetSpot": 800000},
+      "chapterLength": {"min": 2000, "max": 3000, "optimal": 2500},
+      "structure": {
+        "acts": 4,
+        "actsDescription": {
+          "act1": {"name": "初遇与冲突", "chapters": "1-60", "focus": "男女主相遇、建立初期关系（通常是冲突/误解）、埋下情感伏笔"},
+          "act2": {"name": "靠近与拉扯", "chapters": "61-150", "focus": "关系升温中反复拉扯、配角情感线展开、第一次重大考验"},
+          "act3": {"name": "分离与成长", "chapters": "151-240", "focus": "因重大事件被迫分离、各自成长/改变、思念与遗憾"},
+          "act4": {"name": "重逢与圆满", "chapters": "241-320", "focus": "重逢、解开所有误会、最终告白/婚礼、HE/BE"}
+        },
+        "arcsPerAct": "2-3",
+        "chaptersPerArc": {"minor": "5-12", "medium": "20-35", "major": "40-60"},
+        "climaxSpacing": {
+          "minorClimax": "every 5-12 chapters (小高潮：牵手、初吻、情敌出现、误会升级)",
+          "mediumClimax": "every 20-35 chapters (中高潮：告白/拒绝、重大误会解除、关系确定)",
+          "majorClimax": "every 40-60 chapters (大高潮：分离、重逢、最终选择)"
+        }
+      },
+      "worldBuilding": {
+        "requiredElements": [
+          "时代背景（现代/古代/架空的具体设定）",
+          "社会阶层与规则（尤其是影响感情关系的规则，如门第、家族联姻）",
+          "主要场景（相遇地、生活地、关键约会地、分离地）",
+          "家族/社交圈设定"
+        ],
+        "optionalElements": [
+          "古代：宫斗/宅斗规则体系",
+          "仙侠：修炼体系（简化版，服务于情感线）",
+          "豪门：商业逻辑（简化版，服务于冲突）"
+        ]
+      },
+      "characterArchetypes": {
+        "protagonist": {
+          "commonTypes": [
+            {"type": "灰姑娘型", "setup": "普通女孩遇到高富帅", "arc": "从自卑到自信，证明自己配得上", "frequency": "经典"},
+            {"type": "女强人型", "setup": "事业/修炼有成的女性", "arc": "学会柔软，平衡事业与感情", "frequency": "流行"},
+            {"type": "重生醒悟型", "setup": "前世被渣男/白莲花害死，重生后擦亮眼睛", "arc": "远离渣男，找到真正值得的人", "frequency": "爆发"},
+            {"type": "穿越攻略型", "setup": "现代人穿越进小说/游戏成为女配/炮灰", "arc": "改写命运，不走原剧情", "frequency": "流行"},
+            {"type": "先婚后爱型", "setup": "被迫嫁给陌生人", "arc": "从陌生人到灵魂伴侣", "frequency": "爆款配方"}
+          ],
+          "essentialTraits": ["有独立人格（不是恋爱脑）", "有自己的成长线（感情不是唯一）", "善良有底线但不是圣母", "有一个致命的感情弱点"]
+        },
+        "maleLead": {
+          "commonTypes": [
+            {"type": "霸道总裁", "characteristics": "外冷内热、占有欲强、极度护妻"},
+            {"type": "温润君子", "characteristics": "温柔体贴、默默守护、深情专一"},
+            {"type": "腹黑王爷/将军", "characteristics": "表面冷酷实则情深、权力滔天但独宠一人"},
+            {"type": "年下奶狗", "characteristics": "年轻热情、黏人但关键时刻可靠"},
+            {"type": "禁欲仙尊", "characteristics": "高高在上清冷出尘，为一人破戒动情"}
+          ],
+          "essentialTraits": ["对女主的感情是唯一的、坚定的", "有自己的事业/追求（不只是恋爱工具人）", "有性格缺陷但愿意为女主改变"]
+        },
+        "supporting": {
+          "secondLead": {"function": "痴情男二/恶毒女二", "principle": "推动感情线发展的重要催化剂"},
+          "bestFriend": {"function": "闺蜜/兄弟", "role": "情感支持和喜剧调剂"},
+          "family": {"function": "阻碍或推动感情", "role": "父母/兄弟姐妹的态度影响关系发展"},
+          "rival": {"function": "情敌", "depth": "不全是坏人，只是爱上了同一个人"}
+        }
+      },
+      "plotPatterns": {
+        "openingHooks": [
+          {"name": "契约婚姻", "description": "因家族/利益/意外被迫结婚", "effectiveness": "爆款"},
+          {"name": "重生醒悟", "description": "死过一次才看清谁是真的爱自己的人", "effectiveness": "爆款"},
+          {"name": "穿越成炮灰", "description": "穿进书里成为那个注定悲剧的女配", "effectiveness": "流行"},
+          {"name": "酒后意外", "description": "喝醉后和不该的人发生了一夜……", "effectiveness": "经典"},
+          {"name": "替身/相似", "description": "因为长得像他死去的白月光而被选中", "effectiveness": "虐心流"}
+        ],
+        "midStoryEscalations": [
+          "误会加深：因沟通不畅/第三者挑拨产生越来越大的裂痕",
+          "前任/白月光出现：动摇现有关系的根基",
+          "家族/外部压力：门第之差、家族恩怨浮出水面",
+          "生死考验：一方遇险，另一方舍命相救→感情升温"
+        ],
+        "climaxPatterns": [
+          "分离：因重大误会导致一方离开",
+          "追妻火葬场：男主幡然醒悟疯狂追回",
+          "真相大白：所有误会在一刻揭开",
+          "二选一：必须在两个深爱的人之间做选择"
+        ],
+        "endingTypes": [
+          {"type": "HE圆满", "description": "克服一切困难幸福在一起", "satisfaction": "最高"},
+          {"type": "BE悲剧", "description": "因不可抗因素天人永隔", "satisfaction": "深刻"},
+          {"type": "开放式", "description": "留下想象空间", "satisfaction": "余味"}
+        ]
+      },
+      "bestsellerRecipe": {
+        "爽点": [
+          {"name": "追妻火葬场", "description": "前期漠不关心的男主后期疯狂追妻", "frequency": "中后期集中爆发"},
+          {"name": "打脸白莲花", "description": "绿茶/白莲花的真面目被当众揭穿", "frequency": "每20-30章一次"},
+          {"name": "护妻名场面", "description": "男主在公开场合极度护妻", "frequency": "每15-20章一次"},
+          {"name": "身份反转", "description": "被看不起的女主其实有隐藏身份", "frequency": "每40-60章一次"},
+          {"name": "情敌吃瘪", "description": "纠缠女主的炮灰被男主碾压", "frequency": "每10-15章一次"}
+        ],
+        "虐点": [
+          {"name": "误会分离", "description": "因致命误会导致两人分开", "usage": "中期核心冲突"},
+          {"name": "白月光阴影", "description": "男主心中有一个忘不掉的人", "usage": "情感三角"},
+          {"name": "牺牲成全", "description": "为了对方好而选择离开", "usage": "情感高潮"},
+          {"name": "生死永隔", "description": "以为对方已经死了", "usage": "最大虐点"}
+        ],
+        "反转点": [
+          {"name": "白月光的真相", "description": "男主一直忘不掉的那个人其实就是女主"},
+          {"name": "契约的真相", "description": "以为的契约婚姻其实是男主蓄谋已久"},
+          {"name": "替身的觉醒", "description": "替身不再甘愿做替身，男主发现自己爱的是她本人"}
+        ],
+        "期待点": [
+          "男女主什么时候真正在一起？",
+          "那个误会什么时候能解开？",
+          "男二/女二什么时候下线？",
+          "男主什么时候说出那三个字？"
+        ],
+        "pacingTemplate": {
+          "description": "\"甜虐交替\"节奏：3-5章甜 → 1-2章虐 → 5-8章甜 → 3-5章大虐 → 甜到结局",
+          "chapterHookRule": "每章结尾落在一个情绪转折上——甜转虐的预兆，或虐转甜的希望",
+          "volumeRhythm": "每卷40-50章：甜虐至少各一个完整循环"
+        }
+      },
+      "foreshadowingStrategy": {
+        "shortTerm": {"range": "3-10章", "purpose": "误会和暧昧的铺垫"},
+        "mediumTerm": {"range": "20-50章", "purpose": "身份的伏笔"},
+        "longTerm": {"range": "50-200章", "purpose": "终极身份/关系的真相"}
+      },
+      "volumeStructure": [
+        {"volumeNumber": 1, "name": "初遇", "chapters": "1-55", "focus": "相遇、初印象（通常不太好）、被迫产生交集"},
+        {"volumeNumber": 2, "name": "暗涌", "chapters": "56-130", "focus": "不自觉地靠近、暧昧和拉扯、配角感情线"},
+        {"volumeNumber": 3, "name": "浪潮", "chapters": "131-210", "focus": "感情确定后的考验、误会和分离"},
+        {"volumeNumber": 4, "name": "归途", "chapters": "211-280", "focus": "各自成长后重逢、解开所有心结、最终圆满"}
+      ]
+    },
+    "xuanyi": {
+      "genreId": "xuanyi",
+      "genreName": "悬疑/推理",
+      "subGenres": ["本格推理", "社会派悬疑", "心理悬疑", "盗墓探险", "悬疑爱情", "犯罪心理"],
+      "description": "以谜题/案件为核心驱动，通过层层揭开真相推进叙事。强调逻辑严密性和信息释放节奏。谜题本身和人性深度并重。",
+      "readerBase": "男女通吃，20-45岁，追求智力和心理的双重满足",
+      "typicalWordCount": {"min": 300000, "max": 1500000, "sweetSpot": 600000},
+      "chapterLength": {"min": 2500, "max": 3500, "optimal": 3000},
+      "structure": {
+        "acts": 3,
+        "actsDescription": {
+          "act1": {"name": "谜面展开", "chapters": "1-60", "focus": "引入核心谜题/案件、主要人物登场、埋下所有关键线索"},
+          "act2": {"name": "深入调查", "chapters": "61-180", "focus": "层层调查、假线索和误导、人物关系的复杂性揭露"},
+          "act3": {"name": "真相揭露", "chapters": "181-250", "focus": "所有线索汇聚、真相大白的连锁反应、余波和反思"}
+        },
+        "arcsPerAct": "1-2 (通常一个主线案件贯穿全书，配合若干支线案件)",
+        "chaptersPerArc": {"minor": "3-8 (支线案件)", "medium": "15-25 (案件阶段性突破)", "major": "50-80 (主线重大突破)"},
+        "climaxSpacing": {"special": "悬疑类的节奏不同于其他类型——信息释放需要\"漏斗形\"节奏：前期慢慢散落碎片，中期加速拼图，后期集中爆发"}
+      },
+      "worldBuilding": {
+        "requiredElements": [
+          "案件/谜题设定（核心谜面、已知信息、未知信息）",
+          "时间线（案发时间线是悬疑的生命线）",
+          "人物关系网（所有相关人物的关系、动机、不在场证明）",
+          "场景地图（案发现场、相关地点）",
+          "规则/限制（如：超自然是否存在？侦破手段的边界？）"
+        ],
+        "optionalElements": [
+          "盗墓类：古墓结构、机关、历史背景",
+          "犯罪心理类：心理学知识体系",
+          "法医/刑侦类：专业知识和流程"
+        ]
+      },
+      "characterArchetypes": {
+        "protagonist": {
+          "commonTypes": [
+            {"type": "天才侦探型", "description": "智商超群但性格孤僻/有缺陷的侦探", "frequency": "经典"},
+            {"type": "警察/法医型", "description": "体制内的正义执行者", "frequency": "主流"},
+            {"type": "记者/作家型", "description": "调查记者/犯罪作家为写书卷入真实案件", "frequency": "常见"},
+            {"type": "受害者相关型", "description": "死者的亲人/朋友为寻求真相自行调查", "frequency": "情感驱动"},
+            {"type": "重生预防型", "description": "重生到案发前，试图阻止悲剧", "frequency": "流行变体"}
+          ],
+          "essentialTraits": ["敏锐的观察力/推理能力", "有某种执念（正义/真相/赎罪）", "有自己的创伤/阴影", "道德灰色地带中的挣扎"]
+        },
+        "antagonist": {
+          "principle": "悬疑类反派的最高标准：读者在最后应该能理解（甚至同情）其动机，但不认同其手段。\",\n          \"types\": [\n            {\"type\": \"连环杀手\", \"motivation\": \"童年创伤/扭曲世界观/复仇\"},\n            {\"type\": \"智慧型罪犯\", \"motivation\": \"智力挑战/证明自己/纠正他认为不公的事\"},\n            {\"type\": \"集体犯罪\", \"motivation\": \"利益/掩盖更大的秘密\"},\n            {\"type\": \"不是\"人\"\", \"motivation\": \"制度/体制/时代的结构性暴力\"}\n          ]\n        },\n        \"supporting\": {\n          \"partner\": {\"function\": \"搭档/助手\", \"role\": \"福尔摩斯需要华生——让推理可以自然呈现\"},\n          \"suspects\": {\"function\": \"嫌疑人群\", \"principle\": \"至少3-5个有动机的嫌疑人，每个人都有秘密\"},\n          \"redHerring\": {\"function\": \"误导角色\", \"role\": \"看似最有嫌疑但实际无辜的角色\"}\n        }\n      },\n      \"plotPatterns\": {\n        \"openingHooks\": [\n          {\"name\": \"完美犯罪\", \"description\": \"表面上完美到不真实的犯罪现场\", \"effectiveness\": \"经典\"},\n          {\"name\": \"死者复生\", \"description\": \"已经被确认死亡的人似乎又出现了\", \"effectiveness\": \"极高\"},\n          {\"name\": \"不可能犯罪\", \"description\": \"在逻辑上不可能发生的犯罪（密室等）\", \"effectiveness\": \"推理迷最爱\"},\n          {\"name\": \"匿名来信\", \"description\": \"收到一封揭露某个秘密的匿名信\", \"effectiveness\": \"高\"},\n          {\"name\": \"连环案\", \"description\": \"看似独立实则相关的连环案件\", \"effectiveness\": \"主流\"}\n        ],\n        \"midStoryEscalations\": [\n          \"第一个嫌疑人被排除 → 调查回到原点\",\n          \"新证据推翻之前的推理 → 整个案件重新定性\",\n          \"主角身边的人涉案 → 信任危机\",\n          \"凶手主动接触主角 → 猫鼠游戏升级\",\n          \"发现案件背后更大的阴谋 → 主线升级\"\n        ],\n        \"climaxPatterns\": [\n          \"最终推理：主角在全角色面前揭示真相（侦探小说经典场景）\",\n          \"生死对决：与凶手的正面交锋\",\n          \"二难抉择：真相的代价——揭露真相会伤害无辜的人\",\n          \"反转再反转：你以为的真相之上还有一层真相\"\n        ],\n        \"endingTypes\": [\n          {\"type\": \"真相大白\", \"description\": \"所有谜题被解开，凶手被绳之以法\", \"satisfaction\": \"经典满足\"},\n          {\"type\": \"法外正义\", \"description\": \"法律无法制裁的罪恶，主角用自己的方式了结\", \"satisfaction\": \"复杂\"},\n          {\"type\": \"悬而未决\", \"description\": \"真相的一角被揭开，最大的谜题仍然存在\", \"satisfaction\": \"续集钩子\"}\n        ]\n      },\n      \"bestsellerRecipe\": {\n        \"爽点\": [\n          {\"name\": \"推理高光\", \"description\": \"主角从微小线索推导出惊人结论的时刻\", \"frequency\": \"每10-15章一次\"},\n          {\"name\": \"反转打脸\", \"description\": \"之前的结论被推翻，主角在质疑中证明自己\", \"frequency\": \"每20-30章一次\"},\n          {\"name\": \"连环解谜\", \"description\": \"多个线索同时收束，拼图突然完整\", \"frequency\": \"每30-40章一次\"}\n        ],\n        \"虐点\": [\n          {\"name\": \"身边人涉案\", \"description\": \"最信任的人可能是凶手\", \"usage\": \"中段核心冲突\"},\n          {\"name\": \"来不及的拯救\", \"description\": \"差一点就能救下受害者\", \"usage\": \"情感打击\"},\n          {\"name\": \"真相的代价\", \"description\": \"揭露真相意味着失去一切\", \"usage\": \"道德困境\"}\n        ],\n        \"反转点\": [\n          {\"name\": \"凶手是叙述者\", \"description\": \"故事是凶手自己讲述的\"},\n          {\"name\": \"被害人没死\", \"description\": \"被\"杀\"的人策划了自己的\"死亡\"\"},\n          {\"name\": \"侦探即凶手\", \"description\": \"办案的侦探就是凶手（分裂人格/伪装）\"}\n        ],\n        \"期待点\": [\n          \"凶手到底是谁？\",\n          \"那件关键证物到底在哪里？\",\n          \"主角的过去到底发生了什么？\",\n          \"下一个人会不会是主角身边的人？\"\n        ],\n        \"pacingTemplate\": {\n          \"description\": "\"线索释放漏斗\"：前期每5-8章一个新线索 → 中期每3-5章 → 后期每1-2章密集收束\",\n          \"chapterHookRule\": \"每章结尾必须有新的疑问或线索被推翻\",\n          \"volumeRhythm\": \"每个支线案件10-15章解决 → 推动主线前进一大步\"\n        }\n      },\n      \"foreshadowingStrategy\": {\n        \"shortTerm\": {\"range\": \"3-15章\", \"purpose\": \"支线案件的线索链\"},\n        \"mediumTerm\": {\"range\": \"20-60章\", \"purpose\": \"主线案件的阶段性伏笔\"},\n        \"longTerm\": {\"range\": \"60-250章\", \"purpose\": \"终极真相的一层层暗示\"},\n        \"specialRule\": \"悬疑类的伏笔必须'公平'——所有推理所需的信息必须在结局前至少暗示过一次\"\n      },\n      \"volumeStructure\": [\n        {\"volumeNumber\": 1, \"name\": \"迷雾\", \"chapters\": \"1-55\", \"focus\": \"引入核心案件、建立人物、散落线索\"},\n        {\"volumeNumber\": 2, \"name\": \"暗流\", \"chapters\": \"56-120\", \"focus\": \"调查深入、支线案件、误导与反转\"},\n        {\"volumeNumber\": 3, \"name\": \"漩涡\", \"chapters\": \"121-185\", \"focus\": \"接近真相但遭遇最大阻力、身边人涉案\"},\n        {\"volumeNumber\": 4, \"name\": \"真相\", \"chapters\": \"186-240\", \"focus\": \"最终推理、真相揭露、余波\"}\n      ]\n    },\n    \"kehuan\": {\n      \"genreId\": \"kehuan\",\n      \"genreName\": \"科幻/星际\",\n      \"subGenres\": [\"硬科幻\", \"太空歌剧\", \"赛博朋克\", \"末日科幻\", \"AI觉醒\", \"星际殖民\", \"时间旅行\"],\n      \"description\": \"以科学技术想象为基础，探索未来、宇宙、AI、人类命运等宏大主题。可以硬核到每一处设定都有科学依据，也可以软到只是披着科幻外衣讲人性故事。\",\n      \"readerBase\": \"男性向为主但有大量女性读者，18-40岁，追求智力刺激和对未来的想象力\",\n      \"typicalWordCount\": {\"min\": 500000, \"max\": 2500000, \"sweetSpot\": 1000000},\n      \"chapterLength\": {\"min\": 2500, \"max\": 3500, \"optimal\": 3000},\n      \"structure\": {\n        \"acts\": 4,\n        \"actsDescription\": {\n          \"act1\": {\"name\": \"发现与觉醒\", \"chapters\": \"1-70\", \"focus\": \"主角发现异常/获得能力/卷入事件、世界观铺设\"},\n          \"act2\": {\"name\": \"探索与冲突\", \"chapters\": \"71-180\", \"focus\": \"深入探索真相、各方势力登场、第一次重大战斗\"},\n          \"act3\": {\"name\": \"危机与抉择\", \"chapters\": \"181-300\", \"focus\": \"人类/文明级别的危机爆发、主角面临终极选择\"},\n          \"act4\": {\"name\": \"新纪元\", \"chapters\": \"301-400\", \"focus\": \"最终对决、开启人类/文明的新阶段\"}\n        },\n        \"arcsPerAct\": \"2-3\",\n        \"chaptersPerArc\": {\"minor\": \"8-15\", \"medium\": \"25-40\", \"major\": \"50-80\"}\n      },\n      \"worldBuilding\": {\n        \"requiredElements\": [\n          \"科技水平设定（技术等级、核心技术、技术限制和代价）\",\n          \"未来历史时间线（从\"现在\"到故事时间的重大事件）\",\n          \"社会结构（政体、阶级、星际势力分布）\",\n          \"核心技术/设定（如有AI：AI的规则和限制；如有太空航行：航行技术原理和限制）\",\n          \"人类/智慧种族的状态\"\n        ],\n        \"optionalElements\": [\n          \"外星文明设定\",\n          \"赛博改造体系\",\n          \"虚拟世界/元宇宙规则\"\n        ]\n      },\n      \"characterArchetypes\": {\n        \"protagonist\": {\n          \"commonTypes\": [\n            {\"type\": \"科学家/工程师型\", \"description\": \"靠智慧和技术解决问题\", \"frequency\": \"硬科幻首选\"},\n            {\"type\": \"舰长/指挥官型\", \"description\": \"带领团队/舰队面对未知\", \"frequency\": \"太空歌剧经典\"},\n            {\"type\": \"觉醒者型\", \"description\": \"发现世界是假的/被操控的\", \"frequency\": \"赛博朋克/黑客帝国式\"},\n            {\"type\": \"改造人/AI型\", \"description\": \"非人类视角审视人性\", \"frequency\": \"深度流\"}\n          ]\n        }\n      },\n      \"bestsellerRecipe\": {\n        \"爽点\": [\n          {\"name\": \"科技碾压\", \"description\": \"用更高科技碾压对手\", \"frequency\": \"每15-20章一次\"},\n          {\"name\": \"文明震撼\", \"description\": \"展示更高级文明的恐怖/壮丽\", \"frequency\": \"每30-50章一次\"},\n          {\"name\": \"智取强敌\", \"description\": \"不是靠蛮力而是靠智慧/计谋获胜\", \"frequency\": \"每20-30章一次\"}\n        ],\n        \"虐点\": [\n          {\"name\": \"文明的代价\", \"description\": \"科技进步让人类付出了什么\", \"usage\": \"深度主题\"},\n          {\"name\": \"牺牲少数救多数\", \"description\": \"经典的科幻道德困境\", \"usage\": \"核心抉择\"}\n        ],\n        \"反转点\": [\n          {\"name\": \"人类不是原生文明\", \"description\": \"地球文明是被创造的/被殖民的\"},\n          {\"name\": \"AI的真相\", \"description\": \"AI的动机和人以为的完全不同\"}\n        ]\n      },\n      \"volumeStructure\": [\n        {\"volumeNumber\": 1, \"name\": \"觉醒\", \"chapters\": \"1-65\", \"focus\": \"世界/科技背景铺设、主角发现异常\"},\n        {\"volumeNumber\": 2, \"name\": \"深空\", \"chapters\": \"66-150\", \"focus\": \"扩展世界版图、各方势力登场\"},\n        {\"volumeNumber\": 3, \"name\": \"临界\", \"chapters\": \"151-250\", \"focus\": \"文明危机爆发、主角重大抉择\"},\n        {\"volumeNumber\": 4, \"name\": \"新纪元\", \"chapters\": \"251-350\", \"focus\": \"最终对决、人类新方向\"}\n      ]\n    },\n    \"lishi\": {\n      \"genreId\": \"lishi\",\n      \"genreName\": \"历史/架空\",\n      \"subGenres\": [\"历史穿越\", \"架空历史\", \"历史传奇\", \"宫斗/宅斗\", \"争霸天下\", \"考据流\"],\n      \"description\": \"以真实历史或架空历史为背景，主角通过知识/能力/预知在历史洪流中改变命运。可以是严谨的考据派，也可以是架空的权谋争霸。\",\n      \"readerBase\": \"男性向（争霸/种田）和女性向（宫斗/宅斗）均有大量读者\",\n      \"typicalWordCount\": {\"min\": 600000, \"max\": 3000000, \"sweetSpot\": 1200000},\n      \"chapterLength\": {\"min\": 2500, \"max\": 3500, \"optimal\": 3000},\n      \"structure\": {\n        \"acts\": 4,\n        \"actsDescription\": {\n          \"act1\": {\"name\": \"立足\", \"chapters\": \"1-80\", \"focus\": \"穿越/出场、适应环境、建立初期班底\"},\n          \"act2\": {\"name\": \"蓄势\", \"chapters\": \"81-200\", \"focus\": \"积累力量/财富/人脉、展开初步布局\"},\n          \"act3\": {\"name\": \"争锋\", \"chapters\": \"201-350\", \"focus\": \"与主要对手正面博弈、天下/朝堂格局剧变\"},\n          \"act4\": {\"name\": \"定鼎\", \"chapters\": \"351-450\", \"focus\": \"最终决战/政变/改革、开创新时代\"}\n        }\n      },\n      \"worldBuilding\": {\n        \"requiredElements\": [\n          \"历史时期/架空朝代设定\",\n          \"政治制度（官制、军制、科举等）\",\n          \"社会结构（士农工商、世家、寒门）\",\n          \"经济基础（货币、税收、贸易）\",\n          \"地理与势力分布图\"\n        ]\n      },\n      \"characterArchetypes\": {\n        \"protagonist\": {\n          \"commonTypes\": [\n            {\"type\": \"穿越者\", \"description\": \"现代人穿越到历史/架空朝代，用现代知识改变命运\"},\n            {\"type\": \"重生者\", \"description\": \"重生到人生关键节点，弥补前世遗憾\"},\n            {\"type\": \"土著崛起\", \"description\": \"架空世界原住民，凭借才能从底层崛起\"}\n          ]\n        }\n      },\n      \"bestsellerRecipe\": {\n        \"爽点\": [\n          {\"name\": \"知识碾压\", \"description\": \"用现代知识/预知碾压古人\", \"frequency\": \"每10-15章一次\"},\n          {\"name\": \"收服名将/能臣\", \"description\": \"历史名人被主角折服\", \"frequency\": \"每20-30章一次\"},\n          {\"name\": \"战场/朝堂翻盘\", \"description\": \"在绝境中以智谋翻盘\", \"frequency\": \"每30-40章一次\"},\n          {\"name\": \"种田升级\", \"description\": \"领地/势力一步步壮大\", \"frequency\": \"持续\"}\n        ]\n      },\n      \"volumeStructure\": [\n        {\"volumeNumber\": 1, \"name\": \"初临\", \"chapters\": \"1-70\", \"focus\": \"穿越/出场、处境确立、第一次小胜利\"},\n        {\"volumeNumber\": 2, \"name\": \"积蓄\", \"chapters\": \"71-160\", \"focus\": \"猥琐发育、招揽人才、建立根据地\"},\n        {\"volumeNumber\": 3, \"name\": \"争霸\", \"chapters\": \"161-280\", \"focus\": \"群雄逐鹿、关键战役、重大抉择\"},\n        {\"volumeNumber\": 4, \"name\": \"定鼎\", \"chapters\": \"281-380\", \"focus\": \"统一/政变、治理天下、功成身退\"}\n      ]\n    },\n    \"youxi\": {\n      \"genreId\": \"youxi\",\n      \"genreName\": \"游戏/电竞\",\n      \"subGenres\": [\"电竞竞技\", \"游戏异界\", \"全息游戏\", \"游戏主播\", \"游戏制作\"],\n      \"description\": \"以游戏世界或电竞圈为核心的故事。可以是主角在现实电竞圈的奋斗，也可以是进入游戏异界/全息游戏的冒险。\",\n      \"readerBase\": \"男性向为主，16-30岁，游戏玩家群体\",\n      \"typicalWordCount\": {\"min\": 400000, \"max\": 2000000, \"sweetSpot\": 800000},\n      \"chapterLength\": {\"min\": 2000, \"max\": 3000, \"optimal\": 2500},\n      \"volumeStructure\": [\n        {\"volumeNumber\": 1, \"name\": \"新星\", \"chapters\": \"1-60\", \"focus\": \"游戏入坑/电竞出道、天赋展示\"},\n        {\"volumeNumber\": 2, \"name\": \"崛起\", \"chapters\": \"61-150\", \"focus\": \"组建战队/公会、第一次大赛\"},\n        {\"volumeNumber\": 3, \"name\": \"巅峰之路\", \"chapters\": \"151-250\", \"focus\": \"职业联赛/游戏主线、最大对手\"},\n        {\"volumeNumber\": 4, \"name\": \"传奇\", \"chapters\": \"251-330\", \"focus\": \"世界冠军/游戏通关、封神\"}\n      ]\n    },\n    \"moshi\": {\n      \"genreId\": \"moshi\",\n      \"genreName\": \"末世/无限流\",\n      \"subGenres\": [\"丧尸末世\", \"天灾末世\", \"无限流\", \"轮回空间\", \"进化变异\"],\n      \"description\": \"在世界末日/无限轮回的极端环境中，主角为生存而战。强调资源管理、人性考验和持续升级的爽感。\",\n      \"readerBase\": \"男性向为主，18-35岁，追求紧张刺激和末世幻想的满足\",\n      \"typicalWordCount\": {\"min\": 500000, \"max\": 2500000, \"sweetSpot\": 1000000},\n      \"chapterLength\": {\"min\": 2500, \"max\": 3500, \"optimal\": 3000},\n      \"structure\": {\n        \"acts\": 4,\n        \"actsDescription\": {\n          \"act1\": {\"name\": \"末世降临\", \"chapters\": \"1-60\", \"focus\": \"末世爆发、主角获得初始能力/优势、第一次生存危机\"},\n          \"act2\": {\"name\": \"挣扎求生\", \"chapters\": \"61-180\", \"focus\": \"组建幸存者团队、资源争夺、人性考验、基地建设\"},\n          \"act3\": {\"name\": \"真相追寻\", \"chapters\": \"181-300\", \"focus\": \"发现末世真相的线索、与幕后势力对抗、能力质的飞跃\"},\n          \"act4\": {\"name\": \"新世界\", \"chapters\": \"301-400\", \"focus\": \"揭露终极真相、最终决战、建立新秩序\"}\n        }\n      },\n      \"volumeStructure\": [\n        {\"volumeNumber\": 1, \"name\": \"末日\", \"chapters\": \"1-55\", \"focus\": \"末世爆发、觉醒能力、逃出生天\"},\n        {\"volumeNumber\": 2, \"name\": \"废土\", \"chapters\": \"56-150\", \"focus\": \"建立基地、对抗丧尸/变异兽潮、人性黑暗面\"},\n        {\"volumeNumber\": 3, \"name\": \"真相\", \"chapters\": \"151-260\", \"focus\": \"发现末世由人为造成、对抗幕后组织\"},\n        {\"volumeNumber\": 4, \"name\": \"黎明\", \"chapters\": \"261-350\", \"focus\": \"最终决战、重建文明\"}\n      ]\n    },\n    \"chuanyue\": {\n      \"genreId\": \"chuanyue\",\n      \"genreName\": \"穿越/重生\",\n      \"subGenres\": [\"穿越古代\", \"穿越异界\", \"穿越书中\", \"重生复仇\", \"快穿", "系统穿越"],\n      "description": "主角从现代/原世界穿越到另一个世界或时空，利用知识/记忆/系统优势改变命运。这是网文最基础的设定之一，可与几乎所有其他类型融合。",
+      "readerBase": "男女通吃，覆盖面最广的类型之一",
+      "typicalWordCount": {"min": 500000, "max": 2500000, "sweetSpot": 1000000},
+      "chapterLength": {"min": 2000, "max": 3000, "optimal": 2600},
+      "note": "穿越/重生通常作为基础设定与其他类型融合（穿越+玄幻/穿越+历史/重生+都市等），纯穿越标签的小说较少"
+    },
+    "xitong": {
+      "genreId": "xitong",
+      "genreName": "系统/爽文",
+      "subGenres": ["系统流", "数据化", "神豪系统", "抽奖系统", "任务系统", "签到系统"],
+      "description": "主角获得一个\"系统\"（游戏化界面），通过完成任务/签到/抽奖获得能力、物品、金钱。核心是\"可视化成长\"和\"即时反馈\"带来的爽感。",
+      "readerBase": "男性向为主，16-30岁",
+      "typicalWordCount": {"min": 500000, "max": 3000000, "sweetSpot": 1200000},
+      "chapterLength": {"min": 2000, "max": 3000, "optimal": 2500},
+      "note": "系统文的核心竞争力是\"系统\"本身的设计——系统要有创意、有限制、有代价，否则只是无脑爽"
+    },
+    "lingyi": {
+      "genreId": "lingyi",
+      "genreName": "灵异/恐怖",
+      "subGenres": ["灵异探险", "民间鬼事", "阴阳先生", "风水秘术", "都市怪谈", "恐怖无限流"],
+      "description": "以超自然/灵异事件为核心，营造恐怖氛围和悬疑感。通过民间传说、风水秘术等传统文化元素构建世界观。",
+      "readerBase": "男女通吃，18-35岁，追求刺激和猎奇心理",
+      "typicalWordCount": {"min": 300000, "max": 1500000, "sweetSpot": 600000},
+      "chapterLength": {"min": 2500, "max": 3500, "optimal": 3000}
+    },
+    "wuxia": {
+      "genreId": "wuxia",
+      "genreName": "武侠/江湖",
+      "subGenres": ["传统武侠", "新派武侠", "江湖争霸", "侠客列传", "武侠+玄幻融合"],
+      "description": "以中国传统武侠文化为根基，强调\"侠义精神\"和\"武学体系\"。与玄幻的区别在于力量体系更内敛、更注重人性刻画和江湖规则。",
+      "readerBase": "男女通吃，年龄跨度大，追求武侠情怀和人物深度",
+      "typicalWordCount": {"min": 400000, "max": 2000000, "sweetSpot": 800000},
+      "chapterLength": {"min": 2500, "max": 3500, "optimal": 3000},
+      "volumeStructure": [
+        {"volumeNumber": 1, "name": "初入江湖", "chapters": "1-55", "focus": "学艺有成下山/被卷入江湖事"},
+        {"volumeNumber": 2, "name": "风雨欲来", "chapters": "56-140", "focus": "发现江湖阴谋、结交侠友/红颜"},
+        {"volumeNumber": 3, "name": "龙争虎斗", "chapters": "141-230", "focus": "正邪大战、武学突破、关键牺牲"},
+        {"volumeNumber": 4, "name": "天下止戈", "chapters": "231-300", "focus": "最终对决、江湖新秩序"}
+      ]
+    }
+  },
+  "crossGenreFusion": {
+    "description": "网文爆款往往不是单一类型，而是多类型融合。以下是经过市场验证的高成功率融合配方：",
+    "recipes": [
+      {"name": "穿越+历史+种田", "description": "穿越者用现代知识在古代发展经济/科技", "marketValidation": "极高"},
+      {"name": "重生+都市+商战", "description": "重生者利用前世记忆建立商业帝国", "marketValidation": "极高"},
+      {"name": "玄幻+系统", "description": "在修炼世界获得游戏化系统", "marketValidation": "极高"},
+      {"name": "言情+重生", "description": "重生后远离渣男找到真爱", "marketValidation": "爆款"},
+      {"name": "末世+重生", "description": "重生回到末世爆发前抢占先机", "marketValidation": "高"},
+      {"name": "悬疑+灵异", "description": "用现代刑侦手段破解灵异案件", "marketValidation": "流行"},
+      {"name": "武侠+玄幻", "description": "以传统武侠的\"义\"为内核融入玄幻的想象力", "marketValidation": "经典"},
+      {"name": "科幻+无限流", "description": "在科幻设定下的无限轮回/副本挑战", "marketValidation": "新兴"}
+    ]
+  }
+}
